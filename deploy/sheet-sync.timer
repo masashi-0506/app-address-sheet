@@ -1,0 +1,9 @@
+[Unit]
+Description=アプリのアドレス一覧の自動更新（10分ごと）
+
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=10min
+
+[Install]
+WantedBy=timers.target

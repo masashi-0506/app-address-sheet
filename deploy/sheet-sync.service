@@ -1,0 +1,6 @@
+[Unit]
+Description=アプリのアドレス一覧の版を表へ送る
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/sheet-sync/sheet_sync.py
